@@ -1,0 +1,11 @@
+spring:
+  mongodb:
+    host: ${MONGO_HOST:localhost}
+    port: ${MONGO_PORT:27017}
+    username: ${MONGO_ROOT_USERNAME}
+    password: ${MONGO_ROOT_PASSWORD}
+    database: customer
+    authentication-database: admin
+
+server:
+  port: 4001
